@@ -14,6 +14,12 @@ CRP is a secure, anonymous grievance redressal portal built for college campuses
   <img src="https://img.shields.io/badge/status-%20Deployed-orange" alt="Status Badge"/>
 </p>
 
+## 📖 About the Project
+
+Campus Resolve Portal (CRP) is a comprehensive grievance redressal platform designed specifically for educational institutions. Built during the 24-hour CODEMANIA Hackathon at BITS Pilani Hyderabad, this MERN-stack application empowers students, faculty, and staff to voice concerns securely and anonymously. The platform features multi-format complaint submission through text, voice, or video, real-time status tracking with automatic notifications, and a robust admin dashboard for efficient grievance management. With privacy at its core, CRP eliminates tracking while maintaining accountability. Beyond academia, the portal's flexible architecture makes it adaptable for corporate feedback systems, government departments, and community organizations, fostering transparent communication and swift resolution.
+
+---
+
 ## 🌐 Live Demo
 
 👉 [Campus Resolve Portal - View Live](https://campus-resolve-portal-crp.vercel.app/)
